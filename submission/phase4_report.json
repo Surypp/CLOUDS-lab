@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-d7oj6vojna-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/project-a989743c-0573-4e9d-bae-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-883b2a",
+    "chat_replies": 3,
+    "instance": "ec478e44",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " be with woes this impostety, signierance of\nher tlate for an and duling whily h",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "bb1a9b1e",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
